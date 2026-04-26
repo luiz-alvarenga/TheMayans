@@ -20,4 +20,4 @@ Output
 For each input line, convert and print the value represented by the symbols to our decimal system. The final
 asterisk must be converted as well, so the output ends with a zero, followed by a newline character.
 
-[2025_1.pdf](https://github.com/user-attachments/files/27106113/2025_1.pdf)
+
